@@ -1,0 +1,10 @@
+project_id = "fecvoafnioljiuzidymp"
+
+[functions.initialize-payment]
+verify_jwt = false
+
+[functions.verify-payment]
+verify_jwt = false
+
+[functions.flutterwave-webhook]
+verify_jwt = false
